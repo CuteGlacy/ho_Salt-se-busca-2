@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(107, 31, 206);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main{
+    height: 676px;
+    width: 500px;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    text-align: ;
+}
+
+img{
+    width: 300px;
+    border-radius: 50px;
+}
+
+h1{
+    color: rgb(235, 67, 67);
+    font-size: xx-large;
+}
